@@ -10,7 +10,7 @@ const resume = {
   },
   aboutme: {
     description:
-      "Full-Stack Developer with 8+ years of experience delivering modern, high-performance applications, with additional expertise in Computer-Aided Dispatch platforms and ERP systems. Key achievements:",
+      "Full-Stack Developer with 8+ years of software development experience combining application engineering, data management, and emerging AI capabilities. Built health care expense and revenue platforms using React, TypeScript, Node.js, and SQL, while developing data-driven features and cloud-based solutions. Brings a unique blend of full-stack engineering, database expertise, analytics, and AI knowledge to build intelligent and scalable business applications. Key achievements:",
     achievements: [
       "Designed a modular cloud architecture using React, Node.js, Express, and Firebase, reducing infrastructure duplication while establishing a foundation for multi-tenant SaaS growth.",
       "Built interactive BI dashboards tracking 9+ KPIs, reducing admin decision-making time by 40% through real-time expense and claims analytics.",
