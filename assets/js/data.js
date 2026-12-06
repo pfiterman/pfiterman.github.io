@@ -43,8 +43,10 @@ const resume = {
       "Prisma ORM",
       "MySQL",
       "PostgreSQL",
-      "Microsoft Azure",
       "SQL Server",
+      "Microsoft Azure",
+      "GCP",
+      "AWS"
     ],
     tools: [
       "GitHub",
